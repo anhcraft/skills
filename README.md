@@ -1,6 +1,6 @@
-# Frontend Agent Skills for Codex and Claude Code
+# Personal Agent Skills
 
-Reusable instructions for building and reviewing web interfaces. Use Astryx Design System when a React project uses Astryx or you want to adopt it. Use Frontend Foundations for general UI work across stacks.
+I use this repository to share reusable skills for Codex and Claude Code. The collection starts with frontend workflows and will grow as I add skills for other tasks.
 
 ## Available skills
 
@@ -44,7 +44,7 @@ The submodules are only needed to browse the upstream material locally. Check th
 
 ## Contributing
 
-Corrections, clearer examples, and new skills for recurring frontend workflows are welcome.
+Corrections, clearer examples, and new skills for recurring workflows are welcome.
 
 1. Edit the relevant skill or add a top-level folder with a `SKILL.md`. Use a lowercase, hyphenated folder name and match it in the frontmatter's `name` field. Write a `description` that says what the skill does and when to use it.
 2. Keep the main workflow in `SKILL.md` and link to supporting details with relative paths. Credit any upstream material you use and update the skills list if you add or rename a skill.
