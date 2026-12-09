@@ -11,7 +11,9 @@ I use this repository to share reusable skills for Codex and Claude Code. The co
 
 ### From a Git repository
 
-Run the Skills CLI from the project where you want to use the skill. It requires Node.js 22.20 or later. Replace `OWNER/REPO` with this repository's GitHub owner and name, or pass its public Git URL. [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill)
+Run the Skills CLI from the project where you want to use the skill. It requires Node.js 22.20 or later. [Skills CLI](https://github.com/vercel-labs/skills#install-a-skill)
+
+With npm.
 
 ```sh
 npx skills add anhcraft/skills --skill frontend-foundations -a codex
@@ -21,7 +23,17 @@ npx skills add anhcraft/skills --skill frontend-foundations -a claude-code
 npx skills add anhcraft/skills --skill astryx-design-system -a claude-code
 ```
 
-Choose the command for your agent. Replace `frontend-foundations` with `astryx-design-system` to install the Astryx skill, or add `-g` to install for your user across projects.
+With pnpm. [pnpm dlx documentation](https://pnpm.io/cli/dlx)
+
+```sh
+pnpm dlx skills add anhcraft/skills --skill frontend-foundations -a codex
+pnpm dlx skills add anhcraft/skills --skill astryx-design-system -a codex
+
+pnpm dlx skills add anhcraft/skills --skill frontend-foundations -a claude-code
+pnpm dlx skills add anhcraft/skills --skill astryx-design-system -a claude-code
+```
+
+Choose the command for your agent and skill. Add `-g` to install for your user across projects.
 
 If your Codex installation includes `$skill-installer`, you can also ask Codex to install a skill by passing its GitHub folder URL, for example `$skill-installer https://github.com/OWNER/REPO/tree/BRANCH/frontend-foundations`. [Codex skill installer example](https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4)
 
