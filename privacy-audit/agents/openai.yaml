@@ -1,0 +1,3 @@
+interface:
+  display_name: "Privacy Audit"
+  short_description: "Audit code and configuration for GDPR and CCPA risks"

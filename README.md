@@ -4,6 +4,8 @@ I use this repository to share reusable skills for Codex and Claude Code. The co
 
 ## Available skills
 
+- [Privacy Audit](privacy-audit/SKILL.md) reviews code and configuration for EU GDPR and California CCPA risks. It defaults to the full repository and supports Git diff reviews. [Offline legal texts and attribution](privacy-audit/references/laws/SOURCES.md) ship with the skill. See [refresh instructions](privacy-audit/references/maintenance.md) for updates.
+
 - [Astryx Design System](astryx-design-system/SKILL.md) covers the installed Astryx CLI, components, theme tokens, responsive layouts, accessibility, and browser verification. It includes a responsive media screen example.
 - [Frontend Foundations](frontend-foundations/SKILL.md) covers responsive layout, overflow, typography, color and contrast, forms, focus, and interaction feedback. It applies the guidance through the project's existing components and styling conventions.
 
@@ -16,20 +18,26 @@ Run the Skills CLI from the project where you want to use the skill. It requires
 With npm.
 
 ```sh
-npx skills add anhcraft/skills --skill frontend-foundations -a codex
-npx skills add anhcraft/skills --skill astryx-design-system -a codex
+npx skills add anhcraft/skills --skill privacy-audit -a codex
+npx skills add anhcraft/skills --skill privacy-audit -a claude-code
 
+npx skills add anhcraft/skills --skill frontend-foundations -a codex
 npx skills add anhcraft/skills --skill frontend-foundations -a claude-code
+
+npx skills add anhcraft/skills --skill astryx-design-system -a codex
 npx skills add anhcraft/skills --skill astryx-design-system -a claude-code
 ```
 
 With pnpm. [pnpm dlx documentation](https://pnpm.io/cli/dlx)
 
 ```sh
-pnpm dlx skills add anhcraft/skills --skill frontend-foundations -a codex
-pnpm dlx skills add anhcraft/skills --skill astryx-design-system -a codex
+pnpm dlx skills add anhcraft/skills --skill privacy-audit -a codex
+pnpm dlx skills add anhcraft/skills --skill privacy-audit -a claude-code
 
+pnpm dlx skills add anhcraft/skills --skill frontend-foundations -a codex
 pnpm dlx skills add anhcraft/skills --skill frontend-foundations -a claude-code
+
+pnpm dlx skills add anhcraft/skills --skill astryx-design-system -a codex
 pnpm dlx skills add anhcraft/skills --skill astryx-design-system -a claude-code
 ```
 

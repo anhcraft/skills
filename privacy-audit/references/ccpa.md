@@ -1,0 +1,10 @@
+# California CCPA technical review
+
+Search the [Civil Code](laws/ca-ccpa.md) for `## 1798.` and the [regulations](laws/ca-ccpa-regulations.md) for `## §`. Check the complete provision and relevant definitions.
+
+- **Applicability.** Check §§ 1798.140, .145 and .146 for California residents, household identifiers, business thresholds, roles and exemptions. Monetary thresholds can change. Mark unknown business facts conditional. A service provider label in code does not establish contractual status.
+- **Collection and use.** Compare collection paths, retention settings and downstream purposes (§ 1798.100, regs §§ 7002–7004, 7012). Inspect notice timing logic and choice symmetry without reviewing notice wording.
+- **Sale and sharing.** Trace data sent to advertising and analytics recipients, including server events. Evaluate sale and cross-context behavioral advertising separately (§§ 1798.120, .135, .140). Check opt-out preference signals including Global Privacy Control, account linkage, queued retries and changes after opt-out (regs §§ 7025–7026). A transfer alone establishes neither sale nor sharing. Check known minors separately (§ 1798.120, regs §§ 7070–7072).
+- **Sensitive information.** Examine precise location, credentials and other covered fields. Check purpose exceptions before flagging a missing limitation control (§ 1798.121, regs § 7027).
+- **Rights.** Follow access, correction and deletion through identity verification, service providers, exceptions and response paths (§§ 1798.105–.115, .125, .130, regs §§ 7020–7024, 7060–7063). Distinguish verification for access from friction imposed on opt-outs.
+- **Security and automated decisions.** Check safeguards under § 1798.100(e). Do not infer a private claim from a weakness (§ 1798.150). For high-risk processing and automated decisions check applicable thresholds, exceptions and phased dates in regs §§ 7120–7157 and 7200–7222 before reporting technical gaps. Flag facts requiring organizational review separately.
